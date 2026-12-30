@@ -1,0 +1,6 @@
+{
+  "name": "Le 8 Américain",
+  "description": "Jeu de cartes classique Le 8 Américain jouable en solo contre des IA configurables ou en multijoueur en ligne avec code de room, médailles et podium animé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
